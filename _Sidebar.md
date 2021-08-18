@@ -1,1 +1,1 @@
-sidebar
+Hi everyone, currently this is the temporary page of the wiki before we move to the internal website for PINUS Tech that we are currently doing 
