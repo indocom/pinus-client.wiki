@@ -4,7 +4,7 @@
 
 These are the list of essential tools that you need to know, but requirements might change depending on our needs 
 #### Software Engineering
-* For the revision control system, we are using Git, for a crash course, you can read [this](https://drive.google.com/file/d/17Fvm0Ny0pPEQfYE3tQVtuDi_hE2drQ20/view?usp=sharing), courtesy of Matthew Ng 
+* For the revision control system, we are using Git, for a crash course, you can read [this](https://docs.google.com/presentation/d/1g7CHP9KX5l8q1fg7-06Ozmlz65flI55qBRDa7iE8Sus/edit?usp=sharing), courtesy of Matthew Ng 
 * For pinus-client, you should learn Typescript (Please read the handbook so you know the syntax and the power of TS), Redux Toolkit, React.js, Tailwind CSS, and Next.js 
 * For other projects, the stacks would be published later 
 
