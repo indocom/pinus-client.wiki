@@ -16,10 +16,10 @@ These are the list of essential tools that you need to know, but requirements mi
 We will be doing a bi-weekly sprint meeting (date to be determined later) for the entire group and also sharing if there is something interesting 
 and also 1 more weekly sprint meeting for each mini-team (there should be 2-3 subteams, each spearheaded by a Y2) 
 
-We will be using a kanban board on GitHub for project management this year to keep track of how each team has been faring 
+We will be using a [kanban board](https://www.atlassian.com/agile/kanban) on GitHub for project management this year to keep track of how each team has been faring 
 
 Regarding repo 
-1. Please always create a new branch that is descriptive every time you work on a new feature
+1. Please always create a new branch with a descriptive name every time you work on a new feature
 2. Create a pull request to merge into the staging branch 
 3. Once in a while, after all the features have been tested, the staging would be merged into main and be deployed for production 
 4. For hotfix, branch out from main, and make a PR to main (not staging)
@@ -36,7 +36,7 @@ Requirement :
 2. Clone the repo into your local machine and understand how the current code works  
 3. Create a new section (like about, admissions, etc) called profile 
 4. Create your profile page including your profile picture, a way to send an email to you (input box), a description of you
-5. Create a PR, for the Y2, please add me / Amadeus as the reviewer, for the Y1, please assign your team seniors as the reviewer 
+5. Create a PR, for the Y2, please add Simon / Amadeus as the reviewer, for the Y1, please assign your team seniors as the reviewer 
 > Yes, let's create a friendly environment so we can learn together, esp Y1
 
 #### UI/UX
