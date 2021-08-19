@@ -20,8 +20,10 @@ Currently, Lumina is using 👍
 Pinus client is the main repository for pinusonline.org and serves as the main platform that serves as an informative page for people who aspire to enter NUS, for people who want to visit NUS, and also for people who are already inside NUS. 
 
 Currently, PINUS-client is using 👍 
-* Next.js (Framework on top of React.js) 
+* Next.JS (Framework on top of React.js) 
+* React.JS
 * Redux-Toolkit
+* Tailwind CSS
 
 ## Future plans 
 Currently, some of the future plans for pinus tech are to expand pinus tech to make products that are beyond web applications. With more and more people expressing interest in joining pinus tech, pinus tech should be able to grow larger and create more interesting products such as 
