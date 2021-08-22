@@ -37,7 +37,7 @@ Requirement :
 3. Create a new section (like about, admissions, etc) called profile 
 4. Create your profile page including your profile picture, a way to send an email to you (input box), a description of you
 5. Create a PR, for the Y2, please add Simon / Amadeus as the reviewer, for the Y1, please assign your team seniors as the reviewer 
-> Yes, let's create a friendly environment so we can learn together, esp Y1
+> Yes, let's create a friendly environment so we can learn together, esp for Y1
 
 #### UI/UX
 In this entry task, you will be making a wireframe for a page about profile page of yourself and publish it in PINUS Figma 
