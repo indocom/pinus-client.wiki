@@ -29,7 +29,7 @@ Be mindful that in your design, you should always think about how to make the bo
 
 ## Technical Prerequisites 
 The tools are not limited to these lists, but here are my suggestions to build a telegram bot (but again since the tech stacks are always evolving, feel free to include any tools of your choice)
-1. Python (Language, other possible [languages](https://core.telegram.org/bots/samples))
+1. Python (Preferred language, other possible [languages](https://core.telegram.org/bots/samples))
 2. [python-telegram-bot](https://github.com/python-telegram-bot/python-telegram-bot) (python telegram bot SDK, it even comes with tutorials and documentation)
 3. [GitHub API](https://docs.github.com/en/rest/guides/getting-started-with-the-rest-api) (You can play around with postman or check other articles on how to use the APIs) 
 
