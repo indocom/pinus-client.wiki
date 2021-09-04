@@ -1,37 +1,34 @@
-## Telegram Bot 
+## React Library Component Refactoring
 
-Telegram bots are third-party applications that run inside Telegram. It can do many things such as Game, Poll, Custom Actions / Workflows, Push notifications, reminders among many other utilities available. 
+The component library is a library that serves as a single source of truth for the UI of the project (and maybe the organization) as it defines the color, spacing, font, size, and many other aspects. It makes the UI consistent and coupled with GUI systems such as `Storybook`, it really makes working with UI/UX designers really smooth as they can easily click to change the font as test the expected behaviors.  
 
-**The purpose of this project is to build a telegram bot that would support the workflow and coordination of **PINUS Tech teams** during the development of other projects.**
+**The purpose of this project is to refactor the components within pinus-client and refactor it as a library that would serve as the single source of truth for the UI for pinus web applications (present and the future)**
 
 ***
  
 ## Background 
 
-In recent years, tech has been a booming industry. More and more freshmen are coming into CS and therefore the number of people joining PINUS Tech is also surging. However, managing a lot of people is very difficult. Many companies have internal tools that would support their workflows, for example, Sea and Shopee have been using [SeaTalk](https://seatalk.io/) for internal communication. 
+In general, there are many component libraries and some of the most famous open-source UI libraries are Material-UI and Chakra-UI. Almost every company if not all also has its own internal design/UI library that would allow the developers to use the components based on the specification made by the UI/UX designers. This allows reduced decision-making points such as how big is big, does it refer to 14pt, 20pt, etc. It also allows us to separate the logical model of design (such as small, medium, and big) with the physical design (14pt, 20pt, 32pt) which makes it easier for the dev to work on (since there are a finite set of values). The principle is often to restrict the developer's options to change the UI to make the UI consistent. 
 
-Therefore, to accommodate the growing number of PINUS Tech members, we want to have **dev tools** that would smoothen our workflows. One easy tool is the Telegram bot. Telegram is very popular in Singapore. It's open-source, and you can make a bot that supports various actions including games. 
+> **Therefore, the purpose of this task is to create and publish our own design library composed of react components** since React.js has naturally defined a Component-Based architecture which is used frequently nowadays. 
 
 ## Requirements 
 
-The telegram bots must be able to support at least these following functionalities (in user stories form) : 
+The library must be able to support at least these following functionalities (in user stories form) : 
 
-1. As a pinus tech member, I want the bot to be able to remind the group before the events started (with the set timing, e.g. remind me at 11 AM) 
-2. As a pinus tech member, I want to be able to add reminders and events which contain a name, description, and the timing of the event
-3. As a pinus tech member, I want to be able to add recurrent events 
-***
-1. As the tech director/project leader, I want to be able to add a bot into a telegram bot that is linked to a specific project that would notify that group to that project (which might contain multiple GitHub repos)
-2. As the tech director/project leader, I want to be able to remove repos that are no longer relevant to the group or add a specific repo to the bot
-3. As a pinus tech developer, I want the bot to automatically post about **every new pull request** to a specific repo that I make into the group and mention (@username) the person that is supposed to review my code, with a short description about my PR 
+1. As a pinus tech member, I must be able to install the library easily using `yarn` or `npm` and used the available components
+2. As a pinus tech dev, I must be able to use it easily and able to find the documentation (either quick documentation or the internal web) 
+3. As a pinus tech UI/UX, I must be able to look at the components easily and test them out by changing the font, color, variant, etc (please check with the UI/UX developers) 
 ***
 
-Be mindful that in your design, you should always think about how to make the bot scalable and easy to add new functionality as much as possible. However, within the scope of this project, the above requirements take priority first during the designing phase and implementation. 
+Be mindful that in your design, you should always think about how to structure the code such that new components can be added easily. Not only that, the components must be able to be **tested** easily. Time is also of the essence since other projects would require to use this library as the source of truth for their designs. 
 
 ## Technical Prerequisites 
-The tools are not limited to these lists, but here are my suggestions to build a telegram bot (but again since the tech stacks are always evolving, feel free to include any tools of your choice)
-1. Python (Preferred language, other possible [languages](https://core.telegram.org/bots/samples))
-2. [python-telegram-bot](https://github.com/python-telegram-bot/python-telegram-bot) (python telegram bot SDK, it even comes with tutorials and documentation)
-3. [GitHub API](https://docs.github.com/en/rest/guides/getting-started-with-the-rest-api) (You can play around with postman or check other articles on how to use the APIs) 
+The tools are not limited to these lists, but here are my suggestions (but again since the tech stacks are always evolving, feel free to include any tools of your choice)
+1. TypeScript 
+2. React.js 
+3. StoryBook 
+4. [npm and yarn](https://fathomtech.io/blog/create-a-react-component-library-using-create-react-app/), use these two to login and publish this library
 
 ## Development Process 
 
