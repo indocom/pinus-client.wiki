@@ -28,7 +28,7 @@ The PINUS Tech internal blog must be able to support at least these following fu
 
 ***
 
-Be mindful that in your design, you should always think about how to make the bot scalable and easy to add new functionality as much as possible because the requirements might evolve as the projects grow bigger, the developers make more components and the UI/UX people are more well-trained. However, within the scope of this project, the above requirements take priority first during the designing phase and implementation. 
+Be mindful that in your design, you should always think about how to make the page scalable and easy to add new functionality as much as possible because the requirements might evolve as the projects grow bigger, the developers make more components and the UI/UX people are more well-trained. However, within the scope of this project, the above requirements take priority first during the designing phase and implementation. 
 
 ## Technical Prerequisites 
 The tools are not limited to these lists, but here are my suggestions to build an internal website (but again since the tech stacks are always evolving, feel free to include any tools of your choice)
