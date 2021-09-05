@@ -44,7 +44,10 @@ In this entry task, you will be making a wireframe for a page about profile page
 
 Requirement 
 1. Understand how Figma works 
-2. Create a wireframe by referencing the style on current pinus website
-3. publish them in figma 
+2. Create a wireframe using Figma about your profile page 
+3. Your profile page should include your picture, a paragraph about yourself, and then away (input box) to send an email to contact you 
+4. You can add a button and set the behavior of the button such that when the button is clicked, the input box becomes empty (just some mock-up that the data is sent)
+5. You can reference the current style on the current pinus website (or current PINUS Figma, you should ask your tech director for access) 
+6. publish them in Pinus Figma
 
-You have 2-3 weeks (ideally 2 weeks to finish the task), please present the deliverables each week during weekly spring meeting!
+You have 2-3 weeks (ideally 2 weeks to finish the task), please present the deliverables each week during the weekly spring meeting!
