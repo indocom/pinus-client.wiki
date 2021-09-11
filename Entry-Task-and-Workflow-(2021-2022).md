@@ -13,7 +13,7 @@ These are the list of essential tools that you need to know, but requirements mi
 * Tools of your choice such as Adobe Illustrator, Photoshop, etc for Graphic Design 
 
 ## Workflow 
-We will be doing a bi-weekly sprint meeting (date to be determined later) for the entire group and also sharing if there is something interesting 
+We will be doing a monthly sprint meeting (date to be determined later) for the entire group and also sharing if there is something interesting 
 and also 1 more weekly sprint meeting for each mini-team (there should be 2-3 subteams, each spearheaded by a Y2) 
 
 We will be using a [kanban board](https://www.atlassian.com/agile/kanban) on GitHub for project management this year to keep track of how each team has been faring 
