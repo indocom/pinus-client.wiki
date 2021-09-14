@@ -20,7 +20,7 @@ The telegram bots must be able to support at least these following functionaliti
 2. As a pinus tech member, I want to be able to add reminders and events which contain a name, description, and the timing of the event
 3. As a pinus tech member, I want to be able to add recurrent events 
 ***
-1. As the tech director/project leader, I want to be able to add a bot into a telegram bot that is linked to a specific project that would notify that group to that project (which might contain multiple GitHub repos)
+1. As the tech director/project leader, I want to be able to add a bot into a telegram group that is linked to a specific project that would notify that group to that project (which might contain multiple GitHub repos)
 2. As the tech director/project leader, I want to be able to remove repos that are no longer relevant to the group or add a specific repo to the bot
 3. As a pinus tech developer, I want the bot to automatically post about **every new pull request** to a specific repo that I make into the group and mention (@username) the person that is supposed to review my code, with a short description about my PR 
 ***
