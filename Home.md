@@ -1,4 +1,4 @@
-# Hi Everyone, Welcome to PINUS Tech!
+# Hi Everyone, Welcome to PINUS Tech (This page is a legacy page from 2021/2022 Pintech team, the new page has been migrated to notion [here](https://humble-channel-11e.notion.site/Sup-People-1e62715d40e946578849fead1dcfc8fa))!
 
 PINUS tech is the tech division of the Indonesian community in NUS. For years, our main project has been building the website for PINUS. Unfortunately, from year to year, the website and the repo have been always changing depending on the team managing it. Therefore since 2020-2021, there has been an attempt to solidify the code-base for the PINUS website so that it is maintainable and extendable. 
 
